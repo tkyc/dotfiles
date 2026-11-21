@@ -6,6 +6,7 @@ require("config.treesitter")
 require("config.telescope")
 require("config.blink")
 require("config.gitsigns")
+require("config.ham")
 
 -- Colour scheme
 vim.cmd [[
