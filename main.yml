@@ -42,7 +42,7 @@
           - graphviz
           - wayland
           - wayland-protocols
-          - wlroots0.19
+          - wlroots0.20
           - wl-clipboard
           - wlr-randr
           - wf-recorder
